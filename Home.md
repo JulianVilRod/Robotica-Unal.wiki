@@ -1,12 +1,7 @@
-# Fundamentos de Robótica Industrial - Universidad Nacional de Colombia
+# Proyecto Final - Fundamentos de Robótica Industrial 
 
-## Proyecto Final
+# Universidad Nacional de Colombia
 
-## Integrantes
-
-Julián Andrés Villanueva Rodríguez - Maestría Automatización Industrial
-
-Natalia Tello Quiroz - Maestría Automatización Industrial
 
 ## Docentes
 
